@@ -1,3 +1,34 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "soda",
+      "description": "Can of soda",
+      "imageUrl": "https://images.unsplash.com/photo-1598038990523-32bcaa29f679?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c29kYSUyMGNhbnxlbnwwfHx8fDE3NTk2OTcyMjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "soda can"
+    },
+    {
+      "id": "chips",
+      "description": "Bag of potato chips",
+      "imageUrl": "https://images.unsplash.com/photo-1617102738820-bee2545405fd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwb3RhdG8lMjBjaGlwc3xlbnwwfHx8fDE3NTk2MTI1MjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "potato chips"
+    },
+    {
+      "id": "chocolate",
+      "description": "Chocolate bar",
+      "imageUrl": "https://images.unsplash.com/photo-1575377427642-087cf684f29d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjaG9jb2xhdGUlMjBiYXJ8ZW58MHx8fHwxNzU5NjYzMzkwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chocolate bar"
+    },
+    {
+      "id": "water",
+      "description": "Bottle of water",
+      "imageUrl": "https://images.unsplash.com/photo-1544003484-3cd181d17917?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx3YXRlciUyMGJvdHRsZXxlbnwwfHx8fDE3NTk2Njg3MDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "water bottle"
+    },
+    {
+      "id": "sandwich",
+      "description": "Fresh sandwich",
+      "imageUrl": "https://images.unsplash.com/photo-1540713434306-58505cf1b6fc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzYW5kd2ljaHxlbnwwfHx8fDE3NTk2NDI3OTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sandwich"
+    }
+  ]
 }
